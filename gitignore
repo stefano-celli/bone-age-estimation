@@ -1,0 +1,25 @@
+# Dataset (da scaricare separatamente da Kaggle)
+data/
+
+# Pesi del modello addestrato (file grandi)
+*.pth
+
+# File di submission generato dall'inferenza
+submission.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Ambienti virtuali
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
